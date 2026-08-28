@@ -1,0 +1,8 @@
+data:
+  sensor:
+    entity_id: sensor.air_quality_station_status
+    name: Air quality station status with a deliberately long name
+    state: Calibrating
+    unit: ""
+    icon: mdi-air-filter
+    updated_at: "08:18"

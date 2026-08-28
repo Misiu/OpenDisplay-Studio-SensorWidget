@@ -1,0 +1,8 @@
+data:
+  sensor:
+    entity_id: sensor.bathroom_humidity
+    name: Bathroom humidity
+    state: "48"
+    unit: "%"
+    icon: mdi-water-percent
+    updated_at: "08:17"

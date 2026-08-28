@@ -1,0 +1,8 @@
+data:
+  sensor:
+    entity_id: sensor.living_room_temperature
+    name: Living room temperature
+    state: "21.7"
+    unit: "°C"
+    icon: mdi-thermometer
+    updated_at: "08:15"

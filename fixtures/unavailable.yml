@@ -1,0 +1,8 @@
+data:
+  sensor:
+    entity_id: sensor.outdoor_temperature
+    name: Outdoor temperature
+    state: Unavailable
+    unit: "°C"
+    icon: mdi-thermometer
+    updated_at: "08:19"

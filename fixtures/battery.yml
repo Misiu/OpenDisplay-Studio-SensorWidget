@@ -1,0 +1,8 @@
+data:
+  sensor:
+    entity_id: sensor.front_door_battery
+    name: Front door battery
+    state: "61"
+    unit: "%"
+    icon: mdi-battery-60
+    updated_at: "08:20"
