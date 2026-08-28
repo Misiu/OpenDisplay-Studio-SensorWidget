@@ -3,6 +3,8 @@
 A responsive OpenDisplay Studio widget for the current value of one Home
 Assistant sensor. Select the entity once; its friendly name, state, unit,
 Material Design icon, entity ID, and update time are supplied automatically.
+The entity ID and the complete footer can be hidden independently in the
+widget settings. The displayed time remains the entity's last change time.
 
 The same `widget.liquid` file is used by the OpenDisplay Studio CLI preview,
 Home Assistant integration preview, and final Renderer App image.

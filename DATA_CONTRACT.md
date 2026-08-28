@@ -30,8 +30,9 @@ not download image or font resources.
 
 `unit` comes from `unit_of_measurement`, `name` comes from `friendly_name`, and
 `updated_at` is the entity's `last_changed` time in Home Assistant's local time
-zone. Unknown and unavailable states use widget-owned translations with English
-fallback.
+zone. `showEntityId` hides only the right side of the footer, while `showFooter`
+hides the whole footer. Unknown and unavailable states use widget-owned
+translations with English fallback.
 
 Fixtures model this normalized provider result, not the complete Home Assistant
 state object. Keeping fixtures at the provider boundary makes CLI and Home

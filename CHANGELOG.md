@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+- Add independent options for hiding the entity ID or the complete footer.
+- Keep the footer enabled by default and continue showing the entity's last
+  change time.
+
 ## 0.6.0
 
 - Rename the former Entity State widget to Sensor.
